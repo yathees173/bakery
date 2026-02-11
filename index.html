@@ -1,96 +1,137 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sweet Treats Bakery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <div class="header" id="index">
-        <img src="logo.png" alt="Bakery Logo" class="logo">
-        <h1>The Sweet Spot Bakery</h1><br>
-            <a href="index.html#index">Home</a>
-            <a href="index.html#cake">Cakes</a>
-            <a href="index.html#gallery">Gallery</a>
-            <a href="index.html#contact">Contact</a>
-    </div>
-
-    <div class="hero">
-            <h1>Welcome to Our Bakery</h1>
-            <p>Freshly baked cakes and pastries every day!</p>
-            <button>Order Now</button>
-    </div>
-
-
-    <div class="featured" id="cake">
-        <h2>Featured Cakes</h2>
-        <div class="cake-grid">
-            <div class="cake-box">
-                <img src="cake1.png" alt="Chocolate Truffle">
-                <h3>Chocolate Truffle</h3>
-                <p>A rich, decadent core of dark chocolate ganache. It's deeply indulgent and coated in a layer of velvety cocoa.</p>
+    <nav class="navbar navbar-expand-lg sticky-top custom-nav">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="logo.png" alt="Logo" height="100">
+                <span class="h2 ms-2 fw-bold text-white">The Sweet Spot</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link btn-custom mx-1" href="#index">Home</a></li>
+                    <li class="nav-item"><a class="nav-link btn-custom mx-1" href="#cake">Cakes</a></li>
+                    <li class="nav-item"><a class="nav-link btn-custom mx-1" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link btn-custom mx-1" href="#contact">Contact</a></li>
+                </ul>
             </div>
-            <div class="cake-box">
-                <img src="cake2.png" alt="Strawberry Cheesecake">
-                <h3>Strawberry Cheesecake</h3>
-                <p>Creamy cheesecake swirled with a sweet and tangy strawberry sauce. It sits on a buttery, crumbly biscuit base.</p>
-            </div>
-            <div class="cake-box">
-                <img src="cake3.png" alt="Vanilla Dream">
-                <h3>Vanilla Dream</h3>
-                <p>A smooth, classic vanilla custard that is both light and comforting. Its simple, creamy flavor is truly timeless.</p>
+        </div>
+    </nav>
+
+    <div class="hero d-flex align-items-center justify-content-center text-center" id="index">
+        <div class="container">
+            <h1 class="display-1 fw-bold">Welcome to Our Bakery</h1>
+            <p class="lead bg-white bg-opacity-75 d-inline-block p-2 rounded">Freshly baked cakes and pastries every day!</p>
+            <div class="mt-4">
+                <button class="btn btn-warning btn-lg px-5">Order Now</button>
             </div>
         </div>
     </div>
 
-    <div class="gallery" id="gallery">
-        <h2>Gallery</h2>
-        <div class="gallery-grid">
-            <div class="gallery-item">
-                <img src="pastry1.png" alt="Vanilla Cupcake">
-                <p>Vanilla Cupcake</p>
+    <section class="featured py-5" id="cake">
+        <div class="container">
+            <h2 class="text-white text-center mb-5 display-4">Featured Cakes</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 cake-box">
+                        <img src="cake1.png" class="card-img-top" alt="Chocolate Truffle">
+                        <div class="card-body text-center">
+                            <h3 class="card-title">Chocolate Truffle</h3>
+                            <p class="card-text">A rich, decadent core of dark chocolate ganache. It's deeply indulgent and coated in a layer of velvety cocoa.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 cake-box">
+                        <img src="cake2.png" class="card-img-top" alt="Strawberry Cheesecake">
+                        <div class="card-body text-center">
+                            <h3 class="card-title">Strawberry Cheesecake</h3>
+                            <p class="card-text">Creamy cheesecake swirled with a sweet and tangy strawberry sauce on a crumbly biscuit base.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 cake-box">
+                        <img src="cake3.png" class="card-img-top" alt="Vanilla Dream">
+                        <div class="card-body text-center">
+                            <h3 class="card-title">Vanilla Dream</h3>
+                            <p class="card-text">A smooth, classic vanilla custard that is both light and comforting. Truly timeless flavor.</p>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="gallery-item">
-                <img src="pastry2.png" alt="Fruit Tart">
-                <p>Fruit Tart</p>
+        </div>
+    </section>
+
+    <section class="gallery py-5" id="gallery">
+        <div class="container text-center">
+            <h2 class="display-4 mb-5">Gallery</h2>
+            <div class="row g-3">
+                <div class="col-6 col-md-4"><div class="gallery-item"><img src="pastry1.png" class="img-fluid rounded" alt="Vanilla Cupcake"><p>Vanilla Cupcake</p></div></div>
+                <div class="col-6 col-md-4"><div class="gallery-item"><img src="pastry2.png" class="img-fluid rounded" alt="Fruit Tart"><p>Fruit Tart</p></div></div>
+                <div class="col-6 col-md-4"><div class="gallery-item"><img src="pastry3.png" class="img-fluid rounded" alt="Chocolate Muffin"><p>Chocolate Muffin</p></div></div>
+                <div class="col-6 col-md-4"><div class="gallery-item"><img src="pastry1.png" class="img-fluid rounded" alt="Vanilla Cupcake"><p>Vanilla Cupcake</p></div></div>
+                <div class="col-6 col-md-4"><div class="gallery-item"><img src="pastry2.png" class="img-fluid rounded" alt="Fruit Tart"><p>Fruit Tart</p></div></div>
+                <div class="col-6 col-md-4"><div class="gallery-item"><img src="pastry3.png" class="img-fluid rounded" alt="Chocolate Muffin"><p>Chocolate Muffin</p></div></div>
             </div>
-            <div class="gallery-item">
-                <img src="pastry3.png" alt="Chocolate Muffin">
-                <p>Chocolate Muffin</p>
-            </div>
-            <div class="gallery-item">
-                <img src="pastry1.png" alt="Vanilla Cupcake">
-                <p>Vanilla Cupcake</p>
-            </div>
-            <div class="gallery-item">
-                <img src="pastry2.png" alt="Fruit Tart">
-                <p>Fruit Tart</p>
-            </div>
-            <div class="gallery-item">
-                <img src="pastry3.png" alt="Chocolate Muffin">
-                <p>Chocolate Muffin</p>
+        </div>
+    </section>
+
+    <section class="contact py-5" id="contact">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-6">
+                <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+                    <div class="card-header bg-dark text-white py-3 text-center">
+                        <h2 class="h3 mb-0">Get in Touch</h2>
+                    </div>
+                    <div class="card-body p-4 p-md-5">
+                        <form id="bakeryContactForm" class="needs-validation" novalidate>
+                            
+                            <div class="form-floating mb-3">
+                                <input type="text" class="form-control" id="userName" placeholder="Name" required>
+                                <label for="userName">Full Name</label>
+                                <div class="invalid-feedback">Please enter your name.</div>
+                            </div>
+
+                            <div class="form-floating mb-3">
+                                <input type="email" class="form-control" id="userEmail" placeholder="name@example.com" required>
+                                <label for="userEmail">Email Address</label>
+                                <div class="invalid-feedback">Please enter a valid email.</div>
+                            </div>
+
+                            <div class="form-floating mb-4">
+                                <textarea class="form-control" id="userMessage" placeholder="Leave a message here" style="height: 150px" required></textarea>
+                                <label for="userMessage">Your Message</label>
+                                <div class="invalid-feedback">Message cannot be empty.</div>
+                            </div>
+
+                            <button type="submit" class="btn btn-warning w-100 py-3 fw-bold text-uppercase shadow-sm">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
+</section>
 
-    <div class="contact" id="contact">
-        <h2>Get in Touch</h2>
-        <form>
-            <input type="text" placeholder="Name" required>
-            <input type="email" placeholder="Email" required>
-            <textarea placeholder="Message" rows="5" required></textarea>
-            <button type="submit">Submit</button>
-        </form>
-    </div>
-
-    <footer class="footer">
+    <footer class="bg-black text-white text-center py-4">
         © 2025 The Sweet Spot Bakery.
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
 </body>
-
 </html>
